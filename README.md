@@ -84,3 +84,5 @@ Possible next additions: cancellable jobs, ZIP restore, file-content search, and
 The editable seven-slide deck is at page://page_b725aa5ad6b88191a28e213d990a7514; export to PowerPoint from the viewer. Its text outline is included in the local download package. Add team names and IDs, and record the revised demo script. The demo video and team registration remain pending.
 
 Implementation reference: [Microsoft Shell clipboard formats](https://learn.microsoft.com/en-us/windows/win32/shell/clipboard).
+
+Submitted team report: [FileDesk Short Report](FileDesk%20Short%20Report.pdf).
